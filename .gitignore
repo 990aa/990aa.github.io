@@ -1,1 +1,8 @@
 assets/courses/
+$build/
+temp/
+*.log
+*.aux
+*.out
+*.tex
+CV-old.pdf
