@@ -69,8 +69,8 @@ window.courseStructures = [
             {
                 title: "Generative modeling",
                 topics: [
-                    "Introduction to generative AI",
-                    "Introduction to probabilistic deep generative modeling",
+                    "Generative AI",
+                    "Probabilistic deep generative modeling",
                     "Generative modeling via variational divergence minimization",
                     "Variational autoencoders: foundations, improvements, and VQ-VAE",
                     "Generative adversarial networks: formulation, WGANs, and applications",
@@ -164,7 +164,7 @@ window.courseStructures = [
                     "Maximization bias and Double Q-learning",
                     "Tabular learning versus parameterized value functions; neural-network Q-learning",
                     "Approximate solution methods: on-policy approximation, value prediction, gradient-descent methods, and linear methods",
-                    "Semi-gradient methods, stochastic gradient descent, introduction to deep reinforcement learning, deep Q-networks, and replay buffers",
+                    "Semi-gradient methods, stochastic gradient descent, deep reinforcement learning, deep Q-networks, and replay buffers",
                     "Advanced value-based methods: Double DQN, prioritized experience replay, dueling architectures, and Expected SARSA"
                 ]
             },
@@ -224,7 +224,7 @@ window.courseStructures = [
             {
                 title: "Online learning and optimization",
                 topics: [
-                    "Introduction to online learning and online machine learning",
+                    "Online learning and online machine learning",
                     "Halving algorithm, Perceptron, and Winnow",
                     "Regret and online learning with expert advice using the Hedge algorithm",
                     "Online linear optimization and online convex optimization"
@@ -233,7 +233,7 @@ window.courseStructures = [
             {
                 title: "Multi-armed bandits",
                 topics: [
-                    "Introduction to multi-armed bandits",
+                    "Multi-armed bandits",
                     "Adversarial bandits and the EXP3 algorithm",
                     "Contextual multi-armed bandits and the EXP4 algorithm",
                     "Stochastic bandits: epsilon-greedy and explore-then-commit",
@@ -251,7 +251,7 @@ window.courseStructures = [
             {
                 title: "Foundations and mathematics",
                 topics: [
-                    "Introduction to statistical learning, notation, matrix algebra, and the machine-learning workflow",
+                    "Statistical learning, matrix algebra, and machine-learning workflow",
                     "Parametric and non-parametric methods; supervised and unsupervised learning; regression and classification",
                     "Model accuracy, fit, prediction versus interpretability, overfitting, underfitting, and the bias-variance tradeoff",
                     "Calculus; linear algebra including least squares, eigenvalues and eigenvectors, symmetric matrices, and singular value decomposition",
@@ -293,10 +293,10 @@ window.courseStructures = [
             {
                 title: "Practical work",
                 topics: [
-                    "End-to-end machine-learning projects with scikit-learn",
-                    "Python data preparation and analysis with NumPy and pandas",
-                    "Implementing regression, classification, support vector machines, decision trees, ensembles, and unsupervised learning with scikit-learn",
-                    "Data preparation, visualization, feature extraction, and mini-project work"
+                    "End-to-end machine-learning project with scikit-learn, xgboost, lightgbm, catboost, optuna, and other libraries",
+                    "Python data preparation and analysis with numpy, scipy, and pandas",
+                    "Data preparation, visualization, feature extraction",
+                    "Implementing regression, classification, support vector machines, decision trees, ensembles, and unsupervised learning"
                 ]
             }
         ]
@@ -923,7 +923,7 @@ window.courseStructures = [
                 title: "Shared- and distributed-memory programming",
                 topics: [
                     "Shared-memory and distributed-memory programming paradigms",
-                    "OpenMP introduction, program constructs, execution model, and directives",
+                    "OpenMP, program constructs, execution model, and directives",
                     "MPI fundamentals, point-to-point communication, and collective communication"
                 ]
             },
