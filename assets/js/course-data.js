@@ -8,7 +8,6 @@ window.courseStructures = [
                 title: "Neural network foundations",
                 topics: [
                     "Machine-learning fundamentals; machine learning versus deep learning",
-                    "History of deep learning",
                     "McCulloch-Pitts neurons and thresholding logic",
                     "Perceptron learning algorithm and convergence",
                     "Multilayer perceptrons and their representation power",
@@ -955,7 +954,7 @@ window.courseStructures = [
             {
                 title: "Speech recognition, synthesis, and diarization",
                 topics: [
-                    "History and foundations of automatic speech recognition (ASR) and text-to-speech (TTS)",
+                    "Automatic speech recognition (ASR) and text-to-speech (TTS)",
                     "ASR components: acoustic modeling, pronunciation lexicons, and n-gram language models",
                     "Hidden Markov models for ASR, TTS, and speaker diarization; monophone and triphone acoustic models",
                     "Information-bottleneck-based clustering for speaker diarization"

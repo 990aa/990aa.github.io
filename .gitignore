@@ -4,5 +4,6 @@ temp/
 *.log
 *.aux
 *.out
-*.tex
 CV-old.pdf
+*.fdb_latexmk
+*.fls
