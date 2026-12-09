@@ -1,0 +1,184 @@
+% !TeX program = xelatex
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,left=0.5in,right=0.5in,top=0.28in,bottom=0.42in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[normalem]{ulem}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{1F3864}
+\definecolor{gray}{HTML}{555555}
+\definecolor{linkblue}{HTML}{1155CC}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkblue,
+    linkcolor=linkblue,
+    pdfauthor={Abdul Ahad},
+    pdftitle={Abdul Ahad}
+}
+\urlstyle{same}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\AtBeginDocument{\fontsize{9}{11}\selectfont}
+
+\newcommand{\cvhref}[2]{%
+    \href{#1}{\textcolor{linkblue}{\uline{#2}}}%
+}
+
+\newcommand{\cvsection}[1]{%
+    \vspace{3pt}%
+    {\color{navy}\bfseries\fontsize{10.56}{12.7}\selectfont #1\par}%
+    \vspace{1.5pt}%
+    {\noindent\hspace*{-1.44pt}\color{navy}%
+        \rule{\dimexpr\linewidth+1.44pt\relax}{0.96pt}\par}%
+    \vspace{3pt}%
+}
+
+\newcommand{\course}[2]{%
+    \cvhref{https://990aa.github.io/\#course/#1}{#2}%
+}
+
+\newcommand{\projectlink}[2]{%
+    \textcolor{gray}{[}\cvhref{#1}{#2}\textcolor{gray}{]}%
+}
+
+\newcommand{\educationentry}[3]{%
+    {\fontsize{9.96}{12}\selectfont\textbf{#1}\hfill{\color{gray}\fontsize{9.48}{11.4}\selectfont #2}\par}
+    {\fontsize{9.48}{11.4}\selectfont\itshape CGPA: 9.50 / 10\par}
+    {\color{gray}\fontsize{8}{9.4}\selectfont Relevant coursework: #3\par}
+    \vspace{4.5pt}%
+}
+
+\setlist[itemize]{
+    leftmargin=13pt,
+    label=\textbullet,
+    itemsep=1.5pt,
+    topsep=1.5pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\fontsize{9.48}{11.5}\selectfont
+}
+
+\begin{document}
+
+{\centering
+    {\color{navy}\bfseries\fontsize{17}{20}\selectfont Abdul Ahad\par}
+    \vspace{1pt}
+    {\color{gray}\fontsize{9}{11}\selectfont
+        +91 9141685085 \textbar\
+        099ahadabdul@gmail.com \textbar\
+        \cvhref{https://990aa.github.io/}{Website} \textbar\
+        \cvhref{https://github.com/990aa}{GitHub} \textbar\
+        \cvhref{https://www.linkedin.com/in/01ahad/}{LinkedIn} \textbar\
+        \cvhref{https://huggingface.co/a-01a}{Hugging Face}\par}
+    \vspace{2pt}
+    {\color{gray}\itshape\fontsize{9}{11}\selectfont
+        Research interests: optimization \& generalization theory in deep learning, adversarial robustness\par}
+}
+
+\cvsection{EDUCATION}
+
+\educationentry
+    {B.Tech, Computer Science and Engineering --- Manipal Academy of Higher Education}
+    {2024 -- 2028}
+    {%
+        \course{calculus}{Calculus},
+        \course{linear-algebra}{Linear Algebra},
+        \course{discrete-mathematics}{Discrete Mathematics},
+        \course{automata-theory-compiler-design}{Automata Theory \& Compiler Design},
+        \course{numerical-methods}{Numerical Methods},
+        \course{parallel-computing}{Parallel Computing},
+        \course{software-engineering-testing-cloud-devops}{Software Engineering, Testing, Cloud \& DevOps}%
+    }
+
+\educationentry
+    {B.S., Data Science and Applications --- Indian Institute of Technology Madras}
+    {2024 -- 2028}
+    {%
+        \course{deep-learning}{Deep Learning},
+        \course{generative-ai}{Generative AI},
+        \course{reinforcement-learning}{Reinforcement Learning},
+        \course{algorithms-for-data-science}{Algorithms for Data Science},
+        \course{sequential-decision-making}{Sequential Decision Making},
+        \course{machine-learning}{Machine Learning},
+        \course{tools-in-data-science}{Tools in Data Science},
+        \course{algorithm-design}{Algorithm Design},
+        \course{probability-and-optimization}{Probability and Optimization},
+        \course{artificial-intelligence}{Artificial Intelligence},
+        \course{speech-technology}{Speech Technology},
+        \course{natural-language-processing}{Natural Language Processing}%
+    }
+
+\cvsection{PUBLICATIONS}
+
+\cvhref{https://openreview.net/pdf?id=EabuvggEbb}{A Spectral Bound on Effective Sharpness for Fisher-Preconditioned Gradient Descent}\par
+{\color{gray}Abdul Ahad, Napa Lakshmi. Transactions on Machine Learning Research (TMLR), 2026. ISSN 2835-8856.}\par
+\begin{itemize}
+    \item Proved a general spectral bound on the effective sharpness seen by Fisher-preconditioned (natural-gradient) optimizers, and an alignment-aware Rayleigh analysis explaining when empirical-Fisher worst-case bounds are loose.
+    \item Validated the bound on exact deep linear networks from 55 to 3,240 parameters, and extended it to matrix-free estimates on MNIST and CIFAR-10 ResNet-18 (11.2M parameters), where K-FAC reached 90.5\% test accuracy.
+\end{itemize}
+
+\cvsection{RESEARCH \& TECHNICAL PROJECTS}
+
+{\fontsize{9.96}{12}\selectfont\textbf{Universal Adversarial Cloak}}
+\projectlink{https://github.com/990aa/universal-adversarial-cloak}{GitHub}
+\projectlink{https://huggingface.co/spaces/a-01a/facecloak}{HF Space}
+{\color{gray}\itshape\fontsize{9}{11}\selectfont\textbar\ PyTorch, Hugging Face, FaceNet, CLIP}\par
+\begin{itemize}
+    \item Designed a projected-gradient-descent (PGD) optimization engine that cloaks biometric and semantic identity against FaceNet and CLIP architectures, framed as a joint-loss adversarial optimization problem.
+    \item Enforced strict L∞-norm constraints in the loss to keep perturbations human-imperceptible, achieving SSIM > 0.98 across all cloaked outputs.
+    \item Ran an automated black-box transferability study against industry-standard oracle models (ArcFace, CLIP ViT-L/14) and used ablations to optimize Mean Residual Similarity (MRS).
+\end{itemize}
+
+{\fontsize{9.96}{12}\selectfont\textbf{Geometric Image Reconstruction}}
+\projectlink{https://github.com/990aa/image-reconstruction}{GitHub}
+{\color{gray}\itshape\fontsize{9}{11}\selectfont\textbar\ PyTorch, NumPy, OpenCV}\par
+\begin{itemize}
+    \item Built a GPU-accelerated hill-climbing engine that reconstructs photographs from geometric primitives via a coarse-to-fine multi-stage schedule.
+    \item Derived a closed-form analytic color solver and Sobel-based gradient routing, removing stochastic color search and improving convergence speed.
+    \item Ran an ablation study across 11 architectural variants, reaching SSIM 0.6059 / PSNR 17.96 dB within a 1-minute compute budget --- outperforming standard evolutionary baselines.
+\end{itemize}
+
+{\fontsize{9.96}{12}\selectfont\textbf{Cryptex: Unsupervised Cryptanalysis Engine}}
+\projectlink{https://github.com/990aa/cryptex}{GitHub}
+{\color{gray}\itshape\fontsize{9}{11}\selectfont\textbar\ Numba, MCMC, HMM}\par
+\begin{itemize}
+    \item Built a cryptanalysis suite for 7 classical cipher families combining adaptive MCMC with parallel tempering, Baum-Welch HMM/EM, and KPA-constrained solvers over Kneser-Ney smoothed 5-gram language models.
+    \item Formulated a statistical cipher-type detector (Index of Coincidence, Kasiski examination, entropy) and a phase-transition analyzer mapping ciphertext length to decryption success, validating theoretical unicity distances empirically.
+    \item Achieved 100\% success and 0.0 Symbol Error Rate across a 130-run benchmark on substitution and transposition ciphers, accelerating the evaluation loop with Numba JIT-compiled tensor operations.
+\end{itemize}
+
+{\fontsize{9.96}{12}\selectfont\textbf{Kivixa Workspace}}
+\projectlink{https://github.com/990aa/kivixa}{GitHub}
+{\color{gray}\itshape\fontsize{9}{11}\selectfont\textbar\ Flutter, llama.cpp}\par
+\begin{itemize}
+    \item Built an offline, cross-platform workspace (distributed via F-Droid and winget) with on-device multi-model LLM inference and a sandboxed Model Context Protocol for secure autonomous file operations.
+    \item Implemented an audio pipeline (Whisper STT, Kokoro neural TTS, voice-activity detection), a local vector database for semantic search, and a math engine for multivariable calculus and hypothesis testing.
+    \item Implemented Git-like version control with SHA-256 content-addressable blob storage and automatic snapshots, plus a Lua-scriptable plugin architecture, a force-directed knowledge graph, and parallel state-driven orchestration.
+\end{itemize}
+
+\cvsection{TECHNICAL SKILLS}
+
+{\fontsize{9.48}{13.1}\selectfont
+\textbf{Languages:} Python, Java, SQL\par
+\textbf{Deep Learning \& GenAI:} PyTorch, Transformers, Hugging Face, PEFT/LoRA, llama.cpp, Unsloth, LangGraph\par
+\textbf{Research Methods:} MCMC \& Bayesian sampling, hypothesis testing, ablation study design, statistical significance analysis\par
+\textbf{Infrastructure:} Docker, FastAPI, PostgreSQL, MongoDB\par}
+
+\cvsection{CERTIFICATIONS}
+
+{\color{gray}\fontsize{9}{11}\selectfont
+    \cvhref{https://www.credly.com/badges/bbf438ab-51c2-43db-a26b-8e5e1115e555/linked_in_profile}{AWS Academy Graduate --- Machine Learning}:
+    cloud-native AWS AI services (SageMaker, Comprehend, Fraud Detection).\par
+    \cvhref{https://www.coursera.org/account/accomplishments/specialization/D17EQ8SD33OL}{MLOps Specialization}:
+    Azure ML, MLFlow, Hugging Face inference pipelines.\par
+    \cvhref{https://www.coursera.org/account/accomplishments/specialization/HKUWHVUFU8V5}{RAG \& Agentic AI Professional}:
+    LangChain, LlamaIndex, multi-agent orchestration (CrewAI).\par}
+
+\end{document}
