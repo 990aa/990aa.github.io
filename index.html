@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/course-structures.css">
     <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = {
@@ -876,7 +877,9 @@ footer {
             <div class="degree">Specialization in Computational Intelligence</div>
             <div class="gpa">CGPA: 9.50 / 10</div>
             <div class="coursework">
-                <strong>Key Coursework:</strong> Linear Algebra, Discrete Mathematics, Multivariable Calculus &amp; Numerical Methods, Artificial Intelligence, Evolutionary Computing &amp; Swarm Intelligence, Machine Translation, Software Engineering &amp; Testing, Automata Theory &amp; Compiler Design, Parallel Computing, DevOps &amp; Cloud Computing
+                <strong>Coursework:</strong>
+                <div id="manipalCourseList" class="course-list" data-course-group="manipal" aria-label="Manipal coursework"></div>
+                <p class="coursework-note"><strong>Other coursework:</strong> Evolutionary Computing &amp; Swarm Intelligence, Machine Translation, Parallel Computing</p>
             </div>
         </div>
 
@@ -889,7 +892,8 @@ footer {
             <div class="degree">Minor in Algorithmic Decision Making</div>
             <div class="gpa">CGPA: 9.50 / 10</div>
             <div class="coursework">
-                <strong>Key Coursework:</strong> Probability &amp; Optimization, Algorithm Design, Algorithms for Data Science, Machine Learning, Deep Learning, Generative AI, Reinforcement Learning, Sequential Decision Making, Tools in Data Science, Application Development
+                <strong>Coursework:</strong>
+                <div id="courseList" class="course-list" data-course-group="iit" aria-label="IIT coursework"></div>
             </div>
         </div>
     </section>
@@ -1212,6 +1216,18 @@ footer {
     </footer>
 
 </main>
+
+<dialog class="course-dialog" id="courseDialog" aria-labelledby="courseTitle" aria-describedby="courseDescription">
+    <div class="course-dialog-header">
+        <h3 id="courseTitle"></h3>
+        <button class="course-dialog-close" id="courseClose" type="button" aria-label="Close course structure">&times;</button>
+    </div>
+    <p class="course-dialog-description" id="courseDescription">Course Contents</p>
+    <div class="course-dialog-content" id="courseContent"></div>
+</dialog>
+
+<script src="assets/js/course-data.js" defer></script>
+<script src="assets/js/course-dialog.js" defer></script>
 
 <script>
 (function () {

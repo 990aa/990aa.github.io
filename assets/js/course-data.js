@@ -1,0 +1,779 @@
+window.courseStructures = [
+    {
+        id: "deep-learning",
+        group: "iit",
+        name: "Deep Learning",
+        sections: [
+            {
+                title: "Neural network foundations",
+                topics: [
+                    "History of deep learning",
+                    "McCulloch-Pitts neurons and thresholding logic",
+                    "Perceptron learning algorithm and convergence",
+                    "Multilayer perceptrons and their representation power",
+                    "Sigmoid neurons; feedforward neural networks and their representation power",
+                    "Neural network layers, activation functions, and loss metrics",
+                    "Backpropagation"
+                ]
+            },
+            {
+                title: "Optimization and regularization",
+                topics: [
+                    "Gradient descent, momentum, Nesterov accelerated gradient, and stochastic gradient descent",
+                    "Adagrad, AdaDelta, RMSProp, Adam, AdaMax, NAdam, and learning-rate schedulers",
+                    "Autoencoders and their relationship to PCA; regularized, denoising, sparse, and contractive autoencoders",
+                    "Bias-variance tradeoff, L2 regularization, and early stopping",
+                    "Dataset augmentation, parameter sharing and tying, input noise, ensemble methods, and dropout",
+                    "Greedy layer-wise pre-training, improved activation functions and weight initialization, and batch normalization"
+                ]
+            },
+            {
+                title: "Representations and computer vision",
+                topics: [
+                    "Learning vector representations of words",
+                    "Convolutional neural networks and architectures: LeNet, AlexNet, ZFNet, VGGNet, GoogLeNet, and ResNet",
+                    "Visualizing convolutional networks: guided backpropagation, DeepDream, DeepArt, and fooling images",
+                    "Building neural networks with TensorFlow/Keras; experimenting with activation functions and optimization methods",
+                    "CNN image classification with datasets such as MNIST and CIFAR-10"
+                ]
+            },
+            {
+                title: "Sequential models and attention",
+                topics: [
+                    "Recurrent neural networks and backpropagation through time",
+                    "Vanishing and exploding gradients; truncated backpropagation through time",
+                    "Gated recurrent units and long short-term memory cells, including addressing vanishing gradients",
+                    "Sequence-model applications: LSTM sentiment analysis, recurrent text generation, and time-series prediction",
+                    "Encoder-decoder models; attention over sequences and images; hierarchical attention",
+                    "Transformer architecture and machine translation"
+                ]
+            }
+        ]
+    },
+    {
+        id: "generative-ai",
+        group: "iit",
+        name: "Generative AI",
+        sections: [
+            {
+                title: "Generative modeling",
+                topics: [
+                    "Introduction to generative AI",
+                    "Introduction to probabilistic deep generative modeling",
+                    "Generative modeling via variational divergence minimization",
+                    "Variational autoencoders: foundations, improvements, and VQ-VAE",
+                    "Generative adversarial networks: formulation, WGANs, and applications",
+                    "Denoising diffusion probabilistic models: formulation, training, and inference",
+                    "Diffusion model variants and implementation; conditional diffusion and score-based models",
+                    "Generating images with GANs and pretrained diffusion models"
+                ]
+            },
+            {
+                title: "Large language models",
+                topics: [
+                    "Tokenization techniques for language models",
+                    "BERT-style encoders for NLP and decoder models for text generation",
+                    "Fine-tuning large language models, including parameter-efficient fine-tuning and LoRA",
+                    "Prompting techniques, prompt fine-tuning, and related adaptation methods",
+                    "Autoregressive models and language-model generation",
+                    "Large language model sampling, inference, and quantization",
+                    "Reinforcement-learning-based language-model alignment: PPO and DPO"
+                ]
+            }
+        ]
+    },
+    {
+        id: "reinforcement-learning",
+        group: "iit",
+        name: "Reinforcement Learning",
+        sections: [
+            {
+                title: "Foundations and bandits",
+                topics: [
+                    "Reinforcement learning framework; supervised learning compared with reinforcement learning; exploration-exploitation dilemma",
+                    "Multi-armed bandits: definitions, applications, and algorithms",
+                    "Contextual bandits and the transition to the full reinforcement-learning problem",
+                    "Markov decision processes: definitions, returns, value functions, and Q-functions"
+                ]
+            },
+            {
+                title: "Dynamic programming and value-based learning",
+                topics: [
+                    "Bellman equation, dynamic programming, value iteration, policy iteration, and generalized policy iteration",
+                    "Policy evaluation and control: temporal-difference learning, SARSA, Q-learning, Monte Carlo methods, TD(lambda), and eligibility traces",
+                    "Maximization bias and Double Q-learning",
+                    "Tabular learning versus parameterized value functions; neural-network Q-learning",
+                    "Function approximation, semi-gradient methods, stochastic gradient descent, deep Q-networks, and replay buffers",
+                    "Advanced value-based methods: Double DQN, prioritized experience replay, dueling architectures, and Expected SARSA"
+                ]
+            },
+            {
+                title: "Policy optimization and actor-critic methods",
+                topics: [
+                    "Policy-gradient motivation, REINFORCE, and the policy-gradient theorem",
+                    "Actor-critic methods, baselines, advantage actor-critic, and A3C",
+                    "Deterministic policy gradients, DDPG, and Soft Actor-Critic"
+                ]
+            },
+            {
+                title: "Advanced topics and applications",
+                topics: [
+                    "Hierarchical reinforcement learning: hierarchies, optimality criteria, semi-Markov decision processes, options, and algorithms",
+                    "Partially observable MDPs: belief states, history-based methods, LSTMs, Q-MDPs, direct solutions, and predictive state representations",
+                    "Model-based reinforcement learning: connections to planning, model types and benefits, learned and Dyna-style models, latent-variable models, and implicit methods",
+                    "Designing reinforcement-learning solutions for real-world problems"
+                ]
+            }
+        ]
+    },
+    {
+        id: "algorithms-for-data-science",
+        group: "iit",
+        name: "Algorithms for Data Science",
+        sections: [
+            {
+                title: "Randomized methods and dimensionality reduction",
+                topics: [
+                    "Foundations of randomized methods and concentration inequalities",
+                    "Randomized singular value decomposition: fundamentals and sampling techniques",
+                    "Applications of randomized SVD to PCA and dimensionality reduction",
+                    "Johnson-Lindenstrauss lemma for dimension reduction",
+                    "Randomized methods for regression",
+                    "Matrix sketching for machine learning"
+                ]
+            },
+            {
+                title: "Graphs, similarity search, and streaming",
+                topics: [
+                    "Spectral graph theory, graph-based clustering, and community detection",
+                    "Graph-based ranking",
+                    "Approximate nearest neighbors: locality-sensitive hashing and similarity search",
+                    "MinHash, SimHash, and Bloom filters",
+                    "Streaming algorithms: Count-Min Sketch, heavy hitters, and frequency moments",
+                    "Reservoir sampling, graph streams, and streaming PCA"
+                ]
+            }
+        ]
+    },
+    {
+        id: "sequential-decision-making",
+        group: "iit",
+        name: "Sequential Decision Making",
+        sections: [
+            {
+                title: "Online learning and optimization",
+                topics: [
+                    "Introduction to online learning and online machine learning",
+                    "Halving algorithm, Perceptron, and Winnow",
+                    "Regret and online learning with expert advice using the Hedge algorithm",
+                    "Online linear optimization and online convex optimization"
+                ]
+            },
+            {
+                title: "Multi-armed bandits",
+                topics: [
+                    "Introduction to multi-armed bandits",
+                    "Adversarial bandits and the EXP3 algorithm",
+                    "Contextual multi-armed bandits and the EXP4 algorithm",
+                    "Stochastic bandits: epsilon-greedy and explore-then-commit",
+                    "Stochastic bandits: upper confidence bound and Thompson sampling",
+                    "Linear bandits and the LinUCB algorithm"
+                ]
+            }
+        ]
+    },
+    {
+        id: "machine-learning",
+        group: "iit",
+        name: "Machine Learning",
+        sections: [
+            {
+                title: "Foundations and mathematics",
+                topics: [
+                    "Introduction to statistical learning, notation, matrix algebra, and the machine-learning workflow",
+                    "Parametric and non-parametric methods; supervised and unsupervised learning; regression and classification",
+                    "Model accuracy, fit, prediction versus interpretability, overfitting, underfitting, and the bias-variance tradeoff",
+                    "Calculus; linear algebra including least squares, eigenvalues and eigenvectors, symmetric matrices, and singular value decomposition",
+                    "Unconstrained, convex, and constrained optimization; convex sets and functions; Lagrange multipliers",
+                    "Probabilistic models, Bayes' theorem, exponential-family distributions, parameter estimation, maximum likelihood, Bayesian estimation, and expectation-maximization",
+                    "Graph theory"
+                ]
+            },
+            {
+                title: "Regression and classification",
+                topics: [
+                    "Simple and multiple linear regression; least-squares estimation, normal equations, and batch and stochastic gradient descent",
+                    "Bayesian linear regression; ridge, LASSO, polynomial, and other regularized regression",
+                    "Qualitative predictors, interaction terms, nonlinear relationships, predictor selection, R-squared, model fit, and prediction",
+                    "Regression diagnostics: residual analysis, influence and leverage, and model adequacy",
+                    "Logistic and multinomial logistic regression as optimization problems",
+                    "Classification with k-nearest neighbors, Naive Bayes, perceptrons, and generative and discriminative models",
+                    "Classification performance: confusion matrix, precision, recall, and ROC curves",
+                    "Support vector classifiers, support vector machines and kernels, and support vector regression"
+                ]
+            },
+            {
+                title: "Unsupervised learning",
+                topics: [
+                    "Representation learning with PCA, image-processing applications, and kernel PCA",
+                    "Missing values and matrix completion",
+                    "Clustering with K-means, kernel K-means, hierarchical clustering, and Gaussian mixture models"
+                ]
+            },
+            {
+                title: "Trees, ensembles, and neural networks",
+                topics: [
+                    "Feature engineering, well-posed machine-learning problems, data representation, and CRISP-DM",
+                    "Decision trees: impurity measures, ID3, C4.5, CART, pruning, classification, strengths, and limitations",
+                    "Ensemble learning: diverse learners, voting, error-correcting output codes, bagging, boosting, AdaBoost, and random forests",
+                    "Artificial neural networks for multiclass classification and neural-network models in scikit-learn"
+                ]
+            },
+            {
+                title: "Practical work",
+                topics: [
+                    "End-to-end machine-learning projects with scikit-learn",
+                    "Python data preparation and analysis with NumPy and pandas",
+                    "Implementing regression, classification, support vector machines, decision trees, ensembles, and unsupervised learning with scikit-learn",
+                    "Data preparation, visualization, feature extraction, and mini-project work"
+                ]
+            }
+        ]
+    },
+    {
+        id: "tools-in-data-science",
+        group: "iit",
+        name: "Tools in Data Science",
+        sections: [
+            {
+                title: "Building and publishing data applications",
+                topics: [
+                    "Development tools and concepts for building models and applications",
+                    "Deployment tools and concepts for publishing models and applications",
+                    "Using large language models to streamline work and add capabilities to applications"
+                ]
+            },
+            {
+                title: "Data sourcing and exploration",
+                topics: [
+                    "Sourcing data from the web, files, and databases",
+                    "Descriptive, predictive, and prescriptive analytics; the process of making sense of data",
+                    "Observations, variables, variable types, and preparing data tables",
+                    "Data exploration with measures of central tendency, distributions, and confidence intervals",
+                    "Visualizing relationships between variables and calculating relationship metrics"
+                ]
+            },
+            {
+                title: "Data preparation",
+                topics: [
+                    "Data quality, cleaning, missing and noisy values, data integration, and entity identification",
+                    "Data quality dimensions: accuracy, completeness, consistency, timeliness, believability, and interpretability",
+                    "Redundancy and correlation analysis; data reduction with PCA, attribute selection, regression, log-linear models, and parametric methods",
+                    "Data reduction with histograms, clustering, sampling, and data-cube aggregation",
+                    "Normalization and discretization with binning, histograms, clustering, decision trees, and correlation analysis",
+                    "Concept hierarchy generation for nominal data"
+                ]
+            },
+            {
+                title: "Statistical analysis and pattern mining",
+                topics: [
+                    "Hypothesis testing with null and alternative hypotheses, p-values, one- and two-tailed tests, Type I and Type II errors, and one- and two-sample Z-tests and t-tests",
+                    "Nonparametric chi-square tests and one-way and two-way analysis of variance",
+                    "Frequent, closed, and maximal itemsets; association and correlation rules measured by support and confidence",
+                    "Apriori, efficient frequent-itemset mining, pattern-growth methods, and vertical data formats",
+                    "Evaluating patterns and association rules"
+                ]
+            },
+            {
+                title: "Forecasting and visualization",
+                topics: [
+                    "Communicating findings through data visualizations and visual stories",
+                    "Time-series trend, seasonal, cyclical, and irregular components; forecasting accuracy",
+                    "Simple and weighted moving averages; single, double (Holt), and triple (Holt-Winters) exponential smoothing",
+                    "Regression forecasting; autoregressive, moving-average, ARMA, ARIMA, and ARIMAX models",
+                    "Stationary and non-stationary series; forecast evaluation with RMSE and MAPE"
+                ]
+            }
+        ]
+    },
+    {
+        id: "algorithm-design",
+        group: "iit",
+        name: "Algorithm Design",
+        sections: [
+            {
+                title: "Algorithm analysis and foundations",
+                topics: [
+                    "Time and space complexity and asymptotic notations",
+                    "Mathematical analysis of non-recursive and recursive algorithms",
+                    "Recurrence relations and their solutions",
+                    "Exhaustive search and problem reduction"
+                ]
+            },
+            {
+                title: "Data structures",
+                topics: [
+                    "Arrays, lists, stacks, queues, and hashing",
+                    "Union-find, priority queues, heaps, and heapsort",
+                    "Binary search trees, balanced AVL trees, and 2-3 trees",
+                    "Binary-tree properties and traversals"
+                ]
+            },
+            {
+                title: "Sorting, searching, and string matching",
+                topics: [
+                    "Selection sort, bubble sort, insertion sort, merge sort, quicksort, counting sort, and heapsort",
+                    "Sequential search and binary search",
+                    "Brute-force string matching, Horspool's algorithm, and the Boyer-Moore algorithm"
+                ]
+            },
+            {
+                title: "Graph algorithms and optimization",
+                topics: [
+                    "Depth-first search, breadth-first search, and topological sorting",
+                    "Warshall's and Floyd's algorithms",
+                    "Minimum spanning trees with Prim's and Kruskal's algorithms; shortest paths with Dijkstra's algorithm",
+                    "Network flows and linear programming"
+                ]
+            },
+            {
+                title: "Algorithmic design strategies",
+                topics: [
+                    "Greedy algorithms",
+                    "Divide and conquer: multiplication of large integers and Strassen's matrix multiplication",
+                    "Dynamic programming: binomial coefficients and knapsack using bottom-up and memory-function methods",
+                    "Huffman trees and coding",
+                    "Backtracking: n-Queens, Hamiltonian circuit, and subset-sum problems",
+                    "Branch and bound: assignment, knapsack, and traveling salesperson problems",
+                    "P, NP, and NP-complete problem definitions"
+                ]
+            }
+        ]
+    },
+    {
+        id: "probability-and-optimization",
+        group: "iit",
+        name: "Probability and Optimization",
+        sections: [
+            {
+                title: "Probability and random variables",
+                topics: [
+                    "Axiomatic probability, sum and product rules, independent events, conditional probability, and Bayes' theorem",
+                    "Discrete and continuous random variables; probability mass, density, and cumulative distribution functions",
+                    "Expectation, mean, variance, moment-generating functions, and inequalities",
+                    "Binomial, Poisson, Gamma, exponential, chi-square, and normal distributions"
+                ]
+            },
+            {
+                title: "Multiple random variables and models",
+                topics: [
+                    "Joint distributions, independence and dependence, and functions of one or more random variables",
+                    "Jointly Gaussian random variables, covariance, and correlation",
+                    "Averages of random variables, limit theorems, and the central limit theorem",
+                    "Probability models for data, including height and weight measurements and IPL powerplay data; histograms and approximate distributions"
+                ]
+            },
+            {
+                title: "Stochastic processes and statistical inference",
+                topics: [
+                    "Random processes and Markov chains; transition matrices",
+                    "Sampling theory",
+                    "Point and interval estimation, maximum-likelihood estimation, and Bayesian estimation",
+                    "Hypothesis testing: significance levels, critical regions, test power, and Type I and Type II errors",
+                    "One- and two-sample Z-tests and t-tests; chi-square tests"
+                ]
+            },
+            {
+                title: "Gradients and optimization",
+                topics: [
+                    "Gradients of vector-valued functions and gradient identities",
+                    "Backpropagation and automatic differentiation",
+                    "Optimization, convex sets and functions, and the simplex method",
+                    "Gradient-descent optimization",
+                    "Constrained optimization and Lagrange multipliers"
+                ]
+            }
+        ]
+    },
+    {
+        id: "discrete-mathematics",
+        group: "manipal",
+        name: "Discrete Mathematics",
+        sections: [
+            {
+                title: "Logic, proofs, and sets",
+                topics: [
+                    "Propositions and truth values; logical connectives including negation, conjunction, disjunction, implication, and biconditional; well-formed formulas and truth tables",
+                    "Logical equivalence, tautologies, contradictions, tautological implication, and laws of propositional logic",
+                    "Predicates and quantifiers; rules of inference; conjunctive and disjunctive normal forms",
+                    "Direct and conditional proofs, proof by contradiction, and quantifier inference",
+                    "Countable and uncountable sets; Cantor's diagonalization"
+                ]
+            },
+            {
+                title: "Induction and recursion",
+                topics: [
+                    "Mathematical induction, strong induction, and the well-ordering principle",
+                    "Recursive definitions and structural induction",
+                    "Recurrence relations and recursive problem solving, including Fibonacci numbers, Tower of Hanoi, lines-in-a-plane and pizza-cutting problems, and the Josephus problem"
+                ]
+            },
+            {
+                title: "Counting and combinatorics",
+                topics: [
+                    "Sum and product rules; the pigeonhole principle",
+                    "Permutations and combinations, including generalized cases; binomial coefficients and lexicographic ordering",
+                    "Generating functions, including partition-generating functions, and the inclusion-exclusion principle",
+                    "Integer partitions and compositions; Ferrers diagrams, conjugate partitions, and restricted partitions"
+                ]
+            },
+            {
+                title: "Relations, lattices, and Boolean algebra",
+                topics: [
+                    "Binary and n-ary relations; reflexive, symmetric, antisymmetric, and transitive properties",
+                    "Closures of relations, equivalence relations, partial and total orderings, and chains",
+                    "Lattices, greatest lower and least upper bounds, lattice operations, and duality",
+                    "Distributive and complemented lattices; Boolean lattices, Boolean algebra, Boolean functions, and De Morgan's laws"
+                ]
+            },
+            {
+                title: "Graphs and trees",
+                topics: [
+                    "Graph definitions and properties: vertices, edges, degrees, walks, trails, paths, cycles, and subgraphs",
+                    "Graph isomorphism, connected components, bipartite graphs, distance, eccentricity, radius, and diameter",
+                    "Eulerian graphs and Hamiltonian paths and cycles",
+                    "Trees, tree properties, centers, and spanning trees; shortest paths and Dijkstra's algorithm"
+                ]
+            },
+            {
+                title: "Algebraic structures",
+                topics: [
+                    "Binary operations and algebraic structures; groupoids, quasigroups, semigroups, and monoids",
+                    "Groups, including Abelian and cyclic groups, groups of numbers, modular arithmetic, and invertible matrices; identity, inverses, and group order",
+                    "Subgroups, subgroup intersections and products, cosets, Lagrange's theorem, normal subgroups, and quotient groups",
+                    "Group homomorphisms and isomorphisms; centers, centralizers, and congruence relations",
+                    "Euclidean and extended Euclidean algorithms, modular exponentiation and inverses, Lucas's theorem for binomial coefficients, and primality testing"
+                ]
+            }
+        ]
+    },
+    {
+        id: "automata-theory-compiler-design",
+        group: "manipal",
+        name: "Automata Theory & Compiler Design",
+        sections: [
+            {
+                title: "Languages and finite automata",
+                topics: [
+                    "Grammars, alphabets, strings, languages, and deterministic finite automata",
+                    "Nondeterministic finite automata, equivalence with deterministic automata, and state minimization",
+                    "Regular expressions and regular grammars; equivalence with regular languages",
+                    "Pumping lemmas and the pigeonhole principle for proving languages are not regular or context-free"
+                ]
+            },
+            {
+                title: "Context-free languages and computation",
+                topics: [
+                    "Context-free grammars, leftmost and rightmost derivations, parse trees, and ambiguity",
+                    "Pushdown automata and the correspondence between pushdown automata and context-free languages",
+                    "Turing machines, variants of Turing machines, and the Church-Turing thesis",
+                    "Decidability, undecidable problems, reductions, and proofs of undecidability",
+                    "Time and space complexity, polynomial-time reductions, P, NP, and NP-completeness"
+                ]
+            },
+            {
+                title: "Compiler foundations and lexical analysis",
+                topics: [
+                    "Compiler construction, compiler evolution, front-end and back-end phases, and the HLL-to-intermediate-to-target-code pipeline",
+                    "Compilation environments: preprocessors, linkers, loaders, and Flex/Bison tools",
+                    "Tokens, lexemes, input buffering, transition diagrams, and scanner implementation with Flex"
+                ]
+            },
+            {
+                title: "Parsing and semantic analysis",
+                topics: [
+                    "Grammar properties including nullable and unit productions; left-recursion elimination and left factoring",
+                    "Recursive-descent and predictive parsing; FIRST and FOLLOW sets, LL(1), and non-recursive predictive parsers",
+                    "Operator-precedence and bottom-up shift-reduce parsing",
+                    "LR(0), SLR(1), LR(1), and LALR(1) parsers; parsing tables, conflicts, precedence, and associativity; parser implementation with Bison",
+                    "Syntax-directed definitions and translation; inherited and synthesized attributes, dependency graphs, evaluation order, and S-attributed and L-attributed definitions",
+                    "Semantic rules with controlled side effects",
+                    "Type checking, type systems, type inference, overloading, polymorphism, and expression evaluation"
+                ]
+            },
+            {
+                title: "Symbol tables and intermediate representations",
+                topics: [
+                    "Symbol-table design, hashing, nested scopes, and lookup",
+                    "Memory layout and allocation, activation records, and parameter passing",
+                    "Abstract syntax trees, directed acyclic graphs, value numbering, and three-address code; expression and control-flow implementation in nanoC",
+                    "Quadruples, triples, static single assignment, array address computation, declarations, and storage layout",
+                    "Boolean expressions, short-circuit evaluation, backpatching, control-flow translation, and procedure calls"
+                ]
+            },
+            {
+                title: "Optimization, code generation, and runtime",
+                topics: [
+                    "Control-flow graphs and basic blocks; common-subexpression elimination, copy propagation, dead-code elimination, constant folding, and peephole optimization",
+                    "Reaching definitions, liveness analysis, loop-invariant code motion, induction variables, and global and interprocedural optimization",
+                    "Target-code generation, instruction selection and scheduling, graph-coloring register allocation, assembly translation, and calling conventions",
+                    "Code-generator inputs, target-machine models, instruction costs, and next-use information",
+                    "Garbage collection, JIT compilation and profiling, parallelizing compilers, SIMD/MIMD, domain-specific compilers, LLVM, and AI-assisted compilation"
+                ]
+            }
+        ]
+    },
+    {
+        id: "software-engineering-testing-cloud-devops",
+        group: "manipal",
+        name: "Software Engineering, Testing, Cloud & DevOps",
+        sections: [
+            {
+                title: "Software lifecycle, requirements, and design",
+                topics: [
+                    "Software development processes and lifecycle; functional and non-functional requirements",
+                    "Software conceptual design, usability, architecture and modeling, quality, and evaluation",
+                    "Program comprehension and debugging; code review and documentation"
+                ]
+            },
+            {
+                title: "Software testing and verification",
+                topics: [
+                    "Testing motivation, lifecycle, terminology, processes, and test automation with JUnit",
+                    "Graph-based testing, graph algorithms, structural graph coverage, and data-flow testing",
+                    "Design, integration, and specification testing; finite-state-machine and classical source-code coverage",
+                    "Logic coverage, clause and predicate criteria, SMT solvers, symbolic execution, and concolic testing",
+                    "Requirements-based functional testing and input-space partitioning",
+                    "Regular-expression and control-flow-graph (CFG) testing; mutation testing, mutation operators, and testing-tool comparisons",
+                    "Object-oriented integration, object-oriented faults, and coupling-based coverage",
+                    "Client-side and server-side web application testing",
+                    "Regression testing, software quality metrics, non-functional testing, and test-driven development"
+                ]
+            },
+            {
+                title: "Cloud foundations, virtualization, and security",
+                topics: [
+                    "Cloud computing evolution, characteristics, comparison with traditional computing, benefits, challenges, business impact, and security",
+                    "Public, private, community, and hybrid deployment models; IaaS, PaaS, and SaaS",
+                    "Service-oriented architecture principles",
+                    "Virtualization concepts, taxonomies, machine reference models, and hardware-level virtualization",
+                    "Type 1 and Type 2 hypervisors; hardware-assisted, full, partial, and para-virtualization; virtualization tradeoffs",
+                    "Cloud security: confidentiality, integrity, availability, threats, and vulnerabilities",
+                    "Governance, privacy laws and compliance, risk assessment, and disaster recovery"
+                ]
+            },
+            {
+                title: "DevOps, microservices, and infrastructure",
+                topics: [
+                    "DevOps principles, lifecycle, practices, benefits, and integration with Agile",
+                    "Microservices architecture, service boundaries and communication, and comparison with monolithic systems",
+                    "Version-control repositories, branching, merging, and collaboration workflows",
+                    "Application containerization with Docker: images, containers, Dockerfiles, layer caching, distribution, storage, networking, and multi-container setups",
+                    "Infrastructure as Code concepts, tools, and paradigms",
+                    "Kubernetes architecture, control planes and nodes, Pods, ReplicaSets, deployments, update strategies, Services and cluster networking, ConfigMaps, and Secrets"
+                ]
+            },
+            {
+                title: "Continuous delivery and operations",
+                topics: [
+                    "Continuous integration, build automation, code-integration triggers, and automated testing",
+                    "Continuous delivery and deployment pipelines: build, test, package, and deploy stages; artifact and container-image management and deployment verification",
+                    "Release and deployment strategies and environment promotion",
+                    "System and application monitoring, performance metrics, logging, and log aggregation",
+                    "Observability, metric-log correlation, alerting, troubleshooting, and root-cause analysis",
+                    "Production Cloud and DevOps adoption, enterprise integration, common failure modes, and end-to-end delivery"
+                ]
+            }
+        ]
+    },
+    {
+        id: "artificial-intelligence",
+        group: "iit",
+        name: "Artificial Intelligence",
+        sections: [
+            {
+                title: "Foundations and intelligent agents",
+                topics: [
+                    "The Turing test, Winograd Schema Challenge, history and state of the art of artificial intelligence",
+                    "How agents should act; mapping percept sequences to actions; agents and environments",
+                    "Agent programs and structures: simple reflex, model-based, goal-based, utility-based, and learning agents",
+                    "Agent behavior and properties; characteristics of the environments in which agents operate"
+                ]
+            },
+            {
+                title: "Problem solving and search",
+                topics: [
+                    "Problem formulation as state-space search; state-space representations, production systems, and problem characteristics",
+                    "Uninformed search: breadth-first, depth-first, depth-limited, iterative-deepening, and uniform-cost search",
+                    "Heuristic search: hill climbing and variants, local-optimum avoidance, best-first search, and A*",
+                    "A* admissibility and monotonicity; memory-efficient A* variants; sequence alignment",
+                    "Population-based and emergent search: genetic algorithms, ant colony optimization, and stochastic local search",
+                    "Adversarial search with minimax, alpha-beta pruning, and SSS*"
+                ]
+            },
+            {
+                title: "Planning, reasoning, and knowledge",
+                topics: [
+                    "Automated planning with goal-stack and partial-order planning; goal trees and AO* problem decomposition",
+                    "Pattern-directed inference, forward-chaining inference engines, and the Rete algorithm",
+                    "Constraint processing with backtracking and arc consistency; combining search and reasoning, the Waltz algorithm, and model-based diagnosis",
+                    "Knowledge-based agents and the Wumpus World: environment specification, action, and reasoning",
+                    "Propositional logic, theorem proving, logic-based agents, simple facts, instances, ISA relationships, and compatible functions and predicates",
+                    "Predicate-calculus knowledge representation, ontological engineering, and the knowledge-engineering process",
+                    "Probability and Bayes' rule; expert-system shells and knowledge acquisition"
+                ]
+            }
+        ]
+    },
+    {
+        id: "linear-algebra",
+        group: "manipal",
+        name: "Linear Algebra",
+        sections: [
+            {
+                title: "Matrices and linear systems",
+                topics: [
+                    "Vectors and matrices; systems of linear equations; determinants",
+                    "Cramer's rule, row and column operations, echelon forms, Gaussian elimination, and solutions of linear systems",
+                    "Matrix rank, invertibility, inverse matrices, elementary matrices, and solving systems by matrix methods"
+                ]
+            },
+            {
+                title: "Vector spaces and linear transformations",
+                topics: [
+                    "Vector spaces and their properties; linear dependence and independence",
+                    "Bases, dimension, rank, null spaces, and the rank-nullity theorem",
+                    "Linear mappings and transformations; ordered bases and matrix representations",
+                    "Images and kernels of linear transformations; finding bases for images and kernels",
+                    "Equivalent and similar matrices; affine subspaces and affine mappings"
+                ]
+            },
+            {
+                title: "Inner products and orthogonality",
+                topics: [
+                    "Lengths, angles, inner products, and norms",
+                    "Orthogonality and orthonormal bases; projections using inner products",
+                    "Gram-Schmidt orthogonalization; orthogonal transformations and rotations"
+                ]
+            },
+            {
+                title: "Eigenvalues and matrix decompositions",
+                topics: [
+                    "Eigenvalues, eigenvectors, characteristic equations, and diagonalization",
+                    "The Cayley-Hamilton theorem and the power method",
+                    "LU factorization, QR factorization with Gram-Schmidt, and singular value decomposition (SVD)",
+                    "Singular values and singular vectors; applications of matrix decompositions"
+                ]
+            }
+        ]
+    },
+    {
+        id: "multivariable-calculus",
+        group: "manipal",
+        name: "Multivariable Calculus",
+        sections: [
+            {
+                title: "Functions and differentiation",
+                topics: [
+                    "Functions of several variables and their visualization; limits and continuity",
+                    "Partial derivatives, directional derivatives, and the gradient",
+                    "Steepest ascent and descent; tangent planes and tangent hyperplanes",
+                    "Critical points, higher-order partial derivatives, Hessian matrices, and local extrema",
+                    "Differentiability of multivariable functions",
+                    "Total derivatives, the chain rule, implicit differentiation, and total differentials",
+                    "Approximate changes and error estimates using total differentials",
+                    "Homogeneous functions and Euler's theorem, including its second-order corollary"
+                ]
+            },
+            {
+                title: "Multiple integration",
+                topics: [
+                    "Double and triple integrals; iterated integrals and changing the order of integration",
+                    "Jacobians and change of variables in multiple integrals",
+                    "Polar, cylindrical, and spherical coordinates",
+                    "Applications of double and triple integrals to areas, volumes, and moments of inertia"
+                ]
+            }
+        ]
+    },
+    {
+        id: "numerical-methods",
+        group: "manipal",
+        name: "Numerical Methods",
+        sections: [
+            {
+                title: "Errors and root finding",
+                topics: [
+                    "Approximation error, percentage error, convergence, and prescribed tolerances",
+                    "Root finding with bisection, regula falsi, and fixed-point iteration",
+                    "Newton-Raphson method, including finding multiple roots"
+                ]
+            },
+            {
+                title: "Interpolation and numerical differentiation",
+                topics: [
+                    "Finite differences and difference tables",
+                    "Newton-Gregory forward and backward interpolation",
+                    "Lagrange interpolation, Newton's divided differences, and inverse interpolation",
+                    "Extrapolation and numerical differentiation from interpolating polynomials"
+                ]
+            },
+            {
+                title: "Numerical integration and differential equations",
+                topics: [
+                    "Newton-Cotes quadrature, the trapezoidal rule, and Simpson's one-third and three-eighths rules",
+                    "Numerical solutions of initial-value problems using Taylor-series, Euler, and modified Euler methods",
+                    "Second- and fourth-order Runge-Kutta methods"
+                ]
+            }
+        ]
+    },
+    {
+        id: "differential-equations-laplace-transforms",
+        group: "manipal",
+        name: "Differential Equations & Laplace Transforms",
+        sections: [
+            {
+                title: "Linear differential equations",
+                topics: [
+                    "Higher-order linear homogeneous and nonhomogeneous differential equations",
+                    "Existence and uniqueness; linear combinations and independence of solutions; the Wronskian",
+                    "Differential operators and their properties; solving constant-coefficient equations",
+                    "Particular solutions using inverse differential operators, undetermined coefficients, and variation of parameters"
+                ]
+            },
+            {
+                title: "Laplace transforms",
+                topics: [
+                    "Laplace transforms and their properties, including derivatives, integrals, and periodic functions",
+                    "Unit-step functions and Heaviside shifting",
+                    "Inverse Laplace transforms using partial fractions and convolution",
+                    "Applications of Laplace transforms to differential and integral equations"
+                ]
+            }
+        ]
+    },
+    {
+        id: "infinite-series-special-functions",
+        group: "manipal",
+        name: "Infinite Series & Special Functions",
+        sections: [
+            {
+                title: "Sequences and series",
+                topics: [
+                    "Convergence and divergence of sequences and infinite series",
+                    "Geometric, integral, p-series, harmonic, comparison, ratio, and root tests",
+                    "Alternating series; absolute and conditional convergence",
+                    "Power series and intervals of convergence"
+                ]
+            },
+            {
+                title: "Beta and Gamma functions",
+                topics: [
+                    "Definitions and properties of the Beta and Gamma functions",
+                    "The Beta-Gamma relation and the duplication formula"
+                ]
+            }
+        ]
+    }
+];
