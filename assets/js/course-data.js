@@ -670,7 +670,7 @@ window.courseStructures = [
     {
         id: "multivariable-calculus",
         group: "manipal",
-        name: "Multivariable Calculus",
+        name: "Multivariable Calculus, Infinite Series & Special Functions",
         sections: [
             {
                 title: "Functions and differentiation",
@@ -692,6 +692,22 @@ window.courseStructures = [
                     "Jacobians and change of variables in multiple integrals",
                     "Polar, cylindrical, and spherical coordinates",
                     "Applications of double and triple integrals to areas, volumes, and moments of inertia"
+                ]
+            },
+            {
+                title: "Sequences and series",
+                topics: [
+                    "Convergence and divergence of sequences and infinite series",
+                    "Geometric, integral, p-series, harmonic, comparison, ratio, and root tests",
+                    "Alternating series; absolute and conditional convergence",
+                    "Power series and intervals of convergence"
+                ]
+            },
+            {
+                title: "Beta and Gamma functions",
+                topics: [
+                    "Definitions and properties of the Beta and Gamma functions",
+                    "The Beta-Gamma relation and the duplication formula"
                 ]
             }
         ]
@@ -754,24 +770,143 @@ window.courseStructures = [
         ]
     },
     {
-        id: "infinite-series-special-functions",
+        id: "parallel-computing",
         group: "manipal",
-        name: "Infinite Series & Special Functions",
+        name: "Parallel Computing",
         sections: [
             {
-                title: "Sequences and series",
+                title: "Parallelism and performance",
                 topics: [
-                    "Convergence and divergence of sequences and infinite series",
-                    "Geometric, integral, p-series, harmonic, comparison, ratio, and root tests",
-                    "Alternating series; absolute and conditional convergence",
-                    "Power series and intervals of convergence"
+                    "Parallelism and Flynn's forms of parallel architecture: SISD, SIMD, MISD, and MIMD",
+                    "Moore's Law, multicore processors, Amdahl's Law, speedup, and performance",
+                    "The PRAM architecture model"
                 ]
             },
             {
-                title: "Beta and Gamma functions",
+                title: "Shared- and distributed-memory programming",
                 topics: [
-                    "Definitions and properties of the Beta and Gamma functions",
-                    "The Beta-Gamma relation and the duplication formula"
+                    "Shared-memory and distributed-memory programming paradigms",
+                    "OpenMP introduction, program constructs, execution model, and directives",
+                    "MPI fundamentals, point-to-point communication, and collective communication"
+                ]
+            },
+            {
+                title: "GPU programming with CUDA",
+                topics: [
+                    "Modern GPU architecture",
+                    "Kernel functions, thread organization, and CUDA program structure",
+                    "Transparent scalability and synchronization",
+                    "GPU memory organization and CUDA memory optimizations"
+                ]
+            }
+        ]
+    },
+    {
+        id: "speech-technology",
+        group: "iit",
+        name: "Speech Technology",
+        sections: [
+            {
+                title: "Signal processing and acoustic features",
+                topics: [
+                    "Signals and systems review; continuous- and discrete-time signals and transforms",
+                    "Discrete Fourier transform, autocorrelation, and cross-correlation",
+                    "Acoustic feature analysis of speech; Gaussian mixture models (GMMs), universal background models (UBM-GMMs), and singular value decomposition"
+                ]
+            },
+            {
+                title: "Speech recognition, synthesis, and diarization",
+                topics: [
+                    "History and foundations of automatic speech recognition (ASR) and text-to-speech (TTS)",
+                    "ASR components: acoustic modeling, pronunciation lexicons, and n-gram language models",
+                    "Hidden Markov models for ASR, TTS, and speaker diarization; monophone and triphone acoustic models",
+                    "Information-bottleneck-based clustering for speaker diarization"
+                ]
+            },
+            {
+                title: "Neural and end-to-end speech systems",
+                topics: [
+                    "Neural acoustic modeling with hybrid DNN, CNN, and TDNN architectures",
+                    "Connectionist Temporal Classification (CTC) and recurrent neural network encoder-decoder approaches for ASR and TTS",
+                    "End-to-end transformer architectures for ASR and TTS, including open problems and applications"
+                ]
+            },
+            {
+                title: "Speaker technologies and speech applications",
+                topics: [
+                    "Speaker recognition and verification with i-vectors and x-vectors; x-vector-based diarization",
+                    "Speaker adaptation with i-vectors, x-vectors, and s-vectors",
+                    "Code-switched speech recognition and speech translation",
+                    "Speech synthesis approaches: unit selection, statistical parametric synthesis (HTS), singing voice synthesis, voice conversion, and generic voice synthesis"
+                ]
+            }
+        ]
+    },
+    {
+        id: "natural-language-processing",
+        group: "iit",
+        name: "Natural Language Processing",
+        sections: [
+            {
+                title: "Language foundations and text processing",
+                topics: [
+                    "Challenges and levels of natural-language processing; linguistic fundamentals",
+                    "Text normalization, tokenization, stop-word removal, stemming, lemmatization, and morphological analysis",
+                    "Finite-state transducers and edit distance",
+                    "N-gram language models"
+                ]
+            },
+            {
+                title: "Classification, sequence labeling, and semantics",
+                topics: [
+                    "Part-of-speech tagging and named-entity recognition",
+                    "Sequence labeling and sequence models with hidden Markov models, maximum entropy Markov models, and conditional random fields",
+                    "Text classification and sentiment analysis with Naive Bayes, logistic regression, and k-nearest neighbors; clustering",
+                    "Distributional and vector semantics; Word2Vec, GloVe, and other word embeddings",
+                    "Discourse processing, anaphora and coreference resolution, and discourse connectives"
+                ]
+            },
+            {
+                title: "Syntax and parsing",
+                topics: [
+                    "Formal grammars of English and context-free grammars",
+                    "Constituency and dependency parsing; parsing algorithms and statistical parsing",
+                    "Logical semantics and semantic role labeling"
+                ]
+            },
+            {
+                title: "Neural NLP, transformers, and language models",
+                topics: [
+                    "Neural networks and neural language models; recurrent neural networks, LSTMs, and GRUs",
+                    "Contextualized embeddings and language models, including TagLM, ELMo, and ULMFiT",
+                    "Attention mechanisms, transformers, self-attention, subword tokenization, and positional encoding",
+                    "Pretrained language models, including BERT and GPT; fine-tuning, transfer learning, and masked language models"
+                ]
+            },
+            {
+                title: "Large language models and generation",
+                topics: [
+                    "Large language models and parameter-efficient fine-tuning with prefix methods, LoRA, and QLoRA",
+                    "Prompting, in-context learning, instruction fine-tuning, emergent behavior, RLHF, and DPO",
+                    "Natural-language generation and decoding with greedy search, random sampling, top-k, top-p, and speculative sampling"
+                ]
+            },
+            {
+                title: "Applications, evaluation, and responsible NLP",
+                topics: [
+                    "Question answering, summarization, natural-language inference, fact-checking, machine translation, and retrieval-augmented generation",
+                    "Model explainability with attention maps, attention flow and rollout, and integrated gradients",
+                    "Evaluation metrics, challenges, ethics, cultural considerations, and bias in NLP"
+                ]
+            },
+            {
+                title: "Conversational AI",
+                topics: [
+                    "Conversational AI components and rule-based, machine-learning-based, and hybrid chatbot architectures",
+                    "Sequence-to-sequence dialogue models and their limitations; attention and transformer-based dialogue with BERT, GPT, and T5",
+                    "Dialogue management, intent recognition, and slot filling",
+                    "Context handling and multi-turn dialogue; custom natural-language-understanding pipelines and API integration",
+                    "Speech-to-text and text-to-speech integration; conversational AI evaluation, end-to-end development, and deployment"
                 ]
             }
         ]
