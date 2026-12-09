@@ -7,13 +7,16 @@ window.courseStructures = [
             {
                 title: "Neural network foundations",
                 topics: [
+                    "Machine-learning fundamentals; machine learning versus deep learning",
                     "History of deep learning",
                     "McCulloch-Pitts neurons and thresholding logic",
                     "Perceptron learning algorithm and convergence",
                     "Multilayer perceptrons and their representation power",
-                    "Sigmoid neurons; feedforward neural networks and their representation power",
+                    "Representation learning and width versus depth in neural networks",
+                    "Sigmoid neurons; deep feedforward neural networks and their representation power",
                     "Neural network layers, activation functions, and loss metrics",
-                    "Backpropagation"
+                    "Backpropagation",
+                    "Tensors, computational graphs, and deep-learning libraries including PyTorch"
                 ]
             },
             {
@@ -21,17 +24,25 @@ window.courseStructures = [
                 topics: [
                     "Gradient descent, momentum, Nesterov accelerated gradient, and stochastic gradient descent",
                     "Adagrad, AdaDelta, RMSProp, Adam, AdaMax, NAdam, and learning-rate schedulers",
-                    "Autoencoders and their relationship to PCA; regularized, denoising, sparse, and contractive autoencoders",
                     "Bias-variance tradeoff, L2 regularization, and early stopping",
                     "Dataset augmentation, parameter sharing and tying, input noise, ensemble methods, and dropout",
                     "Greedy layer-wise pre-training, improved activation functions and weight initialization, and batch normalization"
                 ]
             },
             {
+                title: "Autoencoders and generative learning",
+                topics: [
+                    "Autoencoders and their relationship to PCA; regularized, denoising, sparse, and contractive autoencoders",
+                    "Stochastic encoders and decoders; variational autoencoders",
+                    "Deep generative models, including generative adversarial networks (GANs)"
+                ]
+            },
+            {
                 title: "Representations and computer vision",
                 topics: [
                     "Learning vector representations of words",
-                    "Convolutional neural networks and architectures: LeNet, AlexNet, ZFNet, VGGNet, GoogLeNet, and ResNet",
+                    "Convolutional neural networks and architectures: LeNet, AlexNet, ZFNet, VGGNet, GoogLeNet, ResNet, DenseNet, and PixelNet",
+                    "Transfer-learning techniques for convolutional networks",
                     "Visualizing convolutional networks: guided backpropagation, DeepDream, DeepArt, and fooling images",
                     "Building neural networks with TensorFlow/Keras; experimenting with activation functions and optimization methods",
                     "CNN image classification with datasets such as MNIST and CIFAR-10"
@@ -40,11 +51,12 @@ window.courseStructures = [
             {
                 title: "Sequential models and attention",
                 topics: [
-                    "Recurrent neural networks and backpropagation through time",
+                    "Recurrent and recursive neural networks, including bidirectional recurrent neural networks",
+                    "Backpropagation through time",
                     "Vanishing and exploding gradients; truncated backpropagation through time",
                     "Gated recurrent units and long short-term memory cells, including addressing vanishing gradients",
                     "Sequence-model applications: LSTM sentiment analysis, recurrent text generation, and time-series prediction",
-                    "Encoder-decoder models; attention over sequences and images; hierarchical attention",
+                    "Encoder-decoder sequence-to-sequence models; attention over sequences and images; hierarchical attention",
                     "Transformer architecture and machine translation"
                 ]
             }
@@ -63,21 +75,66 @@ window.courseStructures = [
                     "Generative modeling via variational divergence minimization",
                     "Variational autoencoders: foundations, improvements, and VQ-VAE",
                     "Generative adversarial networks: formulation, WGANs, and applications",
+                    "Autoregressive, normalizing-flow, and energy-based generative models",
                     "Denoising diffusion probabilistic models: formulation, training, and inference",
                     "Diffusion model variants and implementation; conditional diffusion and score-based models",
+                    "Transformer-based generative models",
+                    "Music generation, world models, and multimodal generative models",
                     "Generating images with GANs and pretrained diffusion models"
                 ]
             },
             {
-                title: "Large language models",
+                title: "Large language models and advanced techniques",
                 topics: [
                     "Tokenization techniques for language models",
                     "BERT-style encoders for NLP and decoder models for text generation",
                     "Fine-tuning large language models, including parameter-efficient fine-tuning and LoRA",
                     "Prompting techniques, prompt fine-tuning, and related adaptation methods",
-                    "Autoregressive models and language-model generation",
-                    "Large language model sampling, inference, and quantization",
-                    "Reinforcement-learning-based language-model alignment: PPO and DPO"
+                    "Large language model sampling and inference",
+                    "Scaling laws and efficient language-model training and inference",
+                    "Model compression with knowledge distillation, quantization, and pruning",
+                    "Retrieval-augmented generation (RAG) and updating pretrained-model knowledge bases",
+                    "Reinforcement-learning-based language-model alignment: PPO, RLHF, and DPO"
+                ]
+            },
+            {
+                title: "Prompt engineering and human-centered design",
+                topics: [
+                    "Prompt types and custom techniques: open-ended, closed-ended, instructional, and contextual prompts",
+                    "Zero-shot, few-shot, chain-of-thought, and tree-of-thought prompting; fine-tuning language-model responses",
+                    "Emotion and tone management, user-centered design, creative problem-solving, and persuasion and rhetorical techniques",
+                    "Communication strategies, feedback and revision, prompt analysis, evaluation, and development",
+                    "Cultural and linguistic diversity, accessibility, inclusivity, ethics, and responsibility in prompt design"
+                ]
+            },
+            {
+                title: "Specialized and multimodal prompting",
+                topics: [
+                    "Industry-specific prompts for education, accurate legal and regulatory work, media, marketing, and advertising",
+                    "Psychological and sociological factors; algorithmic thinking and structural design in prompts",
+                    "Data and information management in prompt design",
+                    "Multimodal prompts combining data sources, including visual, musical, and auditory prompts",
+                    "Prompts for risk and crisis management, global communication, and collaboration",
+                    "Prompt evaluation and testing; preparation for emerging prompt-design technologies and trends"
+                ]
+            },
+            {
+                title: "Ethics and responsible use of generative AI",
+                topics: [
+                    "Ethical and unethical uses of generative AI; professional and creative integrity",
+                    "Copyright, intellectual property, and data privacy in generated content",
+                    "Transparency, bias reduction, and third-party fact-checking",
+                    "Benefits and risks of ethical generative-AI use"
+                ]
+            },
+            {
+                title: "Practical applications and projects",
+                topics: [
+                    "PyTorch-based text preprocessing and NLP applications for sentiment analysis, named-entity recognition, and summarization",
+                    "Implementing transformer models in PyTorch for neural machine translation",
+                    "Fine-tuning Hugging Face transformer models for NLP tasks",
+                    "Experimenting with prompt structures, contextual cues, and few-shot learning to improve pretrained-model responses; updating knowledge bases with RAG",
+                    "Developing GPT-based chatbots, fine-tuning BERT for named-entity recognition, and implementing transformer-based machine translation"
                 ]
             }
         ]
@@ -93,17 +150,22 @@ window.courseStructures = [
                     "Reinforcement learning framework; supervised learning compared with reinforcement learning; exploration-exploitation dilemma",
                     "Multi-armed bandits: definitions, applications, and algorithms",
                     "Contextual bandits and the transition to the full reinforcement-learning problem",
-                    "Markov decision processes: definitions, returns, value functions, and Q-functions"
+                    "Finite Markov decision processes and the environment interface; goals, rewards, and returns",
+                    "Episodic and continuing tasks with unified notation; the Markov property and decision processes",
+                    "Value functions, Q-functions, and optimality"
                 ]
             },
             {
                 title: "Dynamic programming and value-based learning",
                 topics: [
-                    "Bellman equation, dynamic programming, value iteration, policy iteration, and generalized policy iteration",
-                    "Policy evaluation and control: temporal-difference learning, SARSA, Q-learning, Monte Carlo methods, TD(lambda), and eligibility traces",
+                    "Bellman equation, dynamic programming, policy evaluation and improvement, value and policy iteration, and generalized policy iteration",
+                    "Asynchronous dynamic programming and the efficiency of dynamic-programming methods",
+                    "Monte Carlo prediction and control: action-value estimation, off-policy prediction with importance sampling, and incremental implementation",
+                    "Temporal-difference prediction and control, advantages and optimality; SARSA, Q-learning, TD(lambda), and eligibility traces",
                     "Maximization bias and Double Q-learning",
                     "Tabular learning versus parameterized value functions; neural-network Q-learning",
-                    "Function approximation, semi-gradient methods, stochastic gradient descent, deep Q-networks, and replay buffers",
+                    "Approximate solution methods: on-policy approximation, value prediction, gradient-descent methods, and linear methods",
+                    "Semi-gradient methods, stochastic gradient descent, introduction to deep reinforcement learning, deep Q-networks, and replay buffers",
                     "Advanced value-based methods: Double DQN, prioritized experience replay, dueling architectures, and Expected SARSA"
                 ]
             },
@@ -256,9 +318,9 @@ window.courseStructures = [
             {
                 title: "Data sourcing and exploration",
                 topics: [
-                    "Sourcing data from the web, files, and databases",
+                    "Data collection, sampling methods and sampling distributions, and data case studies",
                     "Descriptive, predictive, and prescriptive analytics; the process of making sense of data",
-                    "Observations, variables, variable types, and preparing data tables",
+                    "Observations, data types, data tabulation, and preparing data tables",
                     "Data exploration with measures of central tendency, distributions, and confidence intervals",
                     "Visualizing relationships between variables and calculating relationship metrics"
                 ]
@@ -266,9 +328,9 @@ window.courseStructures = [
             {
                 title: "Data preparation",
                 topics: [
-                    "Data quality, cleaning, missing and noisy values, data integration, and entity identification",
+                    "Data quality, cleaning, data imputation for missing values, noisy data, data integration, and entity identification",
                     "Data quality dimensions: accuracy, completeness, consistency, timeliness, believability, and interpretability",
-                    "Redundancy and correlation analysis; data reduction with PCA, attribute selection, regression, log-linear models, and parametric methods",
+                    "Feature engineering, data transformations, redundancy and correlation analysis, and dimensionality reduction with PCA, attribute selection, regression, log-linear models, and parametric methods",
                     "Data reduction with histograms, clustering, sampling, and data-cube aggregation",
                     "Normalization and discretization with binning, histograms, clustering, decision trees, and correlation analysis",
                     "Concept hierarchy generation for nominal data"
@@ -277,17 +339,25 @@ window.courseStructures = [
             {
                 title: "Statistical analysis and pattern mining",
                 topics: [
+                    "Multivariate data analysis with correlation, confidence intervals, and hypothesis tests",
                     "Hypothesis testing with null and alternative hypotheses, p-values, one- and two-tailed tests, Type I and Type II errors, and one- and two-sample Z-tests and t-tests",
-                    "Nonparametric chi-square tests and one-way and two-way analysis of variance",
-                    "Frequent, closed, and maximal itemsets; association and correlation rules measured by support and confidence",
-                    "Apriori, efficient frequent-itemset mining, pattern-growth methods, and vertical data formats",
-                    "Evaluating patterns and association rules"
+                    "Nonparametric chi-square tests and one-way and two-way analysis of variance (ANOVA)"
+                ]
+            },
+            {
+                title: "Recommender systems and association mining",
+                topics: [
+                    "Frequent, closed, and maximal itemsets; association and correlation rules",
+                    "Generating association rules with Apriori and other frequent-itemset mining methods",
+                    "Pattern interestingness measured by support, confidence, lift, and cosine similarity",
+                    "Collaborative filtering with user-based and item-based similarity"
                 ]
             },
             {
                 title: "Forecasting and visualization",
                 topics: [
                     "Communicating findings through data visualizations and visual stories",
+                    "Time-series fundamentals, time zones, period arithmetic, and moving-window functions",
                     "Time-series trend, seasonal, cyclical, and irregular components; forecasting accuracy",
                     "Simple and weighted moving averages; single, double (Holt), and triple (Holt-Winters) exponential smoothing",
                     "Regression forecasting; autoregressive, moving-average, ARMA, ARIMA, and ARIMAX models",
@@ -302,35 +372,41 @@ window.courseStructures = [
         name: "Algorithm Design",
         sections: [
             {
-                title: "Algorithm analysis and foundations",
+                title: "Algorithm analysis and programming foundations",
                 topics: [
                     "Time and space complexity and asymptotic notations",
-                    "Mathematical analysis of non-recursive and recursive algorithms",
-                    "Recurrence relations and their solutions",
+                    "Recursion and mathematical analysis of non-recursive and recursive algorithms; recurrence relations and their solutions",
+                    "Sparse-matrix representations, pointers and arrays of pointers, dynamic memory allocation functions, structures, and arrays of structures",
                     "Exhaustive search and problem reduction"
                 ]
             },
             {
                 title: "Data structures",
                 topics: [
-                    "Arrays, lists, stacks, queues, and hashing",
-                    "Union-find, priority queues, heaps, and heapsort",
-                    "Binary search trees, balanced AVL trees, and 2-3 trees",
-                    "Binary-tree properties and traversals"
+                    "Arrays, hashing, and union-find data structures",
+                    "Singly linked lists and chains; doubly linked lists, circular lists, and lists with header nodes",
+                    "Linked-list operations and applications, including polynomial representation",
+                    "Stacks and queues with array and linked representations; linked stacks and linked queues",
+                    "Circular queues, priority queues and their representations, double-ended queues, and input- or output-restricted queues",
+                    "Expression evaluation and infix, postfix, and prefix expression conversions",
+                    "Tree representations, binary trees, expression trees, traversals, additional tree operations, and threaded binary trees",
+                    "Binary search trees: searching, insertion, and deletion; AVL trees, red-black trees, and 2-3 trees",
+                    "Binary heaps and heap operations"
                 ]
             },
             {
                 title: "Sorting, searching, and string matching",
                 topics: [
                     "Selection sort, bubble sort, insertion sort, merge sort, quicksort, counting sort, and heapsort",
-                    "Sequential search and binary search",
-                    "Brute-force string matching, Horspool's algorithm, and the Boyer-Moore algorithm"
+                    "Linear (sequential) search and binary search",
+                    "Brute-force string matching, Horspool's algorithm, and the Boyer-Moore algorithm",
+                    "Space-time tradeoffs and input enhancement in string matching"
                 ]
             },
             {
                 title: "Graph algorithms and optimization",
                 topics: [
-                    "Depth-first search, breadth-first search, and topological sorting",
+                    "Graph representations; depth-first search, breadth-first search, and topological sorting",
                     "Warshall's and Floyd's algorithms",
                     "Minimum spanning trees with Prim's and Kruskal's algorithms; shortest paths with Dijkstra's algorithm",
                     "Network flows and linear programming"
@@ -341,11 +417,12 @@ window.courseStructures = [
                 topics: [
                     "Greedy algorithms",
                     "Divide and conquer: multiplication of large integers and Strassen's matrix multiplication",
+                    "Decrease and conquer with insertion sort; transform and conquer with presorting, binary search trees, and heapsort",
                     "Dynamic programming: binomial coefficients and knapsack using bottom-up and memory-function methods",
                     "Huffman trees and coding",
                     "Backtracking: n-Queens, Hamiltonian circuit, and subset-sum problems",
                     "Branch and bound: assignment, knapsack, and traveling salesperson problems",
-                    "P, NP, and NP-complete problem definitions"
+                    "Coping with algorithmic limitations; definitions of P, NP, and NP-complete problems"
                 ]
             }
         ]
@@ -368,6 +445,7 @@ window.courseStructures = [
                 title: "Multiple random variables and models",
                 topics: [
                     "Joint distributions, independence and dependence, and functions of one or more random variables",
+                    "Functions of one- and two-dimensional random variables and transformations using Jacobians",
                     "Jointly Gaussian random variables, covariance, and correlation",
                     "Averages of random variables, limit theorems, and the central limit theorem",
                     "Probability models for data, including height and weight measurements and IPL powerplay data; histograms and approximate distributions"
@@ -384,13 +462,55 @@ window.courseStructures = [
                 ]
             },
             {
-                title: "Gradients and optimization",
+                title: "Gradients and continuous optimization",
                 topics: [
-                    "Gradients of vector-valued functions and gradient identities",
+                    "Gradients of scalar- and vector-valued functions, matrix-gradient identities, and useful gradient-computation rules",
                     "Backpropagation and automatic differentiation",
-                    "Optimization, convex sets and functions, and the simplex method",
+                    "Optimization, convex sets, and convex functions",
                     "Gradient-descent optimization",
                     "Constrained optimization and Lagrange multipliers"
+                ]
+            },
+            {
+                title: "Linear programming and allocation models",
+                topics: [
+                    "Linear-programming problem formulation and standard form",
+                    "Graphical solutions, the simplex method, and the Big M method",
+                    "Transportation problem formulation and optimal solutions; balanced and unbalanced problems and degeneracy",
+                    "Assignment problems and the Hungarian method"
+                ]
+            },
+            {
+                title: "Network analysis",
+                topics: [
+                    "Graphs, networks, and flows; sources, sinks, and minimum-cost flow models",
+                    "Maximum flow and the max-flow min-cut theorem",
+                    "Critical Path Method (CPM) and PERT networks"
+                ]
+            },
+            {
+                title: "Inventory and dynamic programming",
+                topics: [
+                    "Inventory fundamentals and single-item deterministic models",
+                    "Purchase-inventory models with one price, price breaks, and multiple price breaks",
+                    "Dynamic programming, forward and backward recursions, and Bellman's principle of optimality",
+                    "Equipment-replacement, allocation, and inventory models"
+                ]
+            },
+            {
+                title: "Decision theory and game theory",
+                topics: [
+                    "Decision-making under certainty with the Analytic Hierarchy Process (AHP)",
+                    "Decision-making under risk with decision trees, expected-value criteria, and variations of expected-value criteria",
+                    "Decision-making under uncertainty with the Laplace, minimax, Savage, and Hurwicz criteria",
+                    "Two-person zero-sum games; maximin and minimax pure strategies and optimal solutions",
+                    "Mixed-strategy games, including 2 x 2, 2 x n, and m x 2 games"
+                ]
+            },
+            {
+                title: "Heuristics and approximation algorithms",
+                topics: [
+                    "Approximation algorithms for the traveling salesperson problem and the vertex-cover problem"
                 ]
             }
         ]
@@ -532,34 +652,45 @@ window.courseStructures = [
                 title: "Software lifecycle, requirements, and design",
                 topics: [
                     "Software development processes and lifecycle; functional and non-functional requirements",
+                    "Waterfall and extended Waterfall, Rapid Application Development, Agile, and Spiral lifecycle models; comparison of life-cycle models",
+                    "Requirements engineering and scenario-, class-, behavior-, pattern-, web-, and mobile-based requirements modeling; SRS and case-study SRS",
                     "Software conceptual design, usability, architecture and modeling, quality, and evaluation",
-                    "Program comprehension and debugging; code review and documentation"
+                    "Design approaches, cohesion and coupling, layered modules, structured analysis and design (SA/SD), data-flow diagrams, and structured design",
+                    "Object-oriented fundamentals and OOAD methodology; SOLID principles",
+                    "UML use-case, class, interaction, activity, state-chart, package, component, and deployment diagrams; Rational Rose and StarUML",
+                    "Architectural, pattern-based, component-level, user-interface, and data design; code generation and project implementation",
+                    "Program comprehension and debugging; code review and software documentation"
                 ]
             },
             {
                 title: "Software testing and verification",
                 topics: [
-                    "Testing motivation, lifecycle, terminology, processes, and test automation with JUnit",
+                    "Testing motivation, lifecycle, terminology, and processes",
+                    "Unit testing and test automation with JUnit and NUnit; black-box and white-box testing strategies for conventional applications",
                     "Graph-based testing, graph algorithms, structural graph coverage, and data-flow testing",
                     "Design, integration, and specification testing; finite-state-machine and classical source-code coverage",
                     "Logic coverage, clause and predicate criteria, SMT solvers, symbolic execution, and concolic testing",
                     "Requirements-based functional testing and input-space partitioning",
                     "Regular-expression and control-flow-graph (CFG) testing; mutation testing, mutation operators, and testing-tool comparisons",
                     "Object-oriented integration, object-oriented faults, and coupling-based coverage",
-                    "Client-side and server-side web application testing",
-                    "Regression testing, software quality metrics, non-functional testing, and test-driven development"
+                    "Testing web and mobile applications, including client-side and server-side testing",
+                    "Review techniques, program-analysis tools, regression testing, software quality metrics, non-functional testing, and test-driven development",
+                    "Software configuration management and risk management"
                 ]
             },
             {
                 title: "Cloud foundations, virtualization, and security",
                 topics: [
                     "Cloud computing evolution, characteristics, comparison with traditional computing, benefits, challenges, business impact, and security",
+                    "Cloud infrastructure and services from Amazon Web Services, Google, Microsoft Azure, and open-source platforms",
                     "Public, private, community, and hybrid deployment models; IaaS, PaaS, and SaaS",
-                    "Service-oriented architecture principles",
+                    "Service-oriented architecture principles and REST services",
                     "Virtualization concepts, taxonomies, machine reference models, and hardware-level virtualization",
-                    "Type 1 and Type 2 hypervisors; hardware-assisted, full, partial, and para-virtualization; virtualization tradeoffs",
-                    "Cloud security: confidentiality, integrity, availability, threats, and vulnerabilities",
-                    "Governance, privacy laws and compliance, risk assessment, and disaster recovery"
+                    "Virtual machines and Type 1 and Type 2 hypervisors; hardware-assisted, full, partial, and para-virtualization",
+                    "Compute, storage, and network virtualization; resource-management and scheduling policies and mechanisms",
+                    "Business continuity, fault tolerance, replication methods, and disaster recovery",
+                    "Cloud security: confidentiality, integrity, availability, virtual-machine security, access control, and identity management",
+                    "Governance, privacy laws and compliance, and risk assessment"
                 ]
             },
             {
@@ -567,20 +698,23 @@ window.courseStructures = [
                 topics: [
                     "DevOps principles, lifecycle, practices, benefits, and integration with Agile",
                     "Microservices architecture, service boundaries and communication, and comparison with monolithic systems",
-                    "Version-control repositories, branching, merging, and collaboration workflows",
-                    "Application containerization with Docker: images, containers, Dockerfiles, layer caching, distribution, storage, networking, and multi-container setups",
+                    "GitHub and version-control repositories, branching, merging, and collaboration workflows",
+                    "Application containerization with Docker: lifecycle and commands, Docker Hub, Dockerfiles, images, volumes, networking, Docker Compose, and multi-container setups",
                     "Infrastructure as Code concepts, tools, and paradigms",
-                    "Kubernetes architecture, control planes and nodes, Pods, ReplicaSets, deployments, update strategies, Services and cluster networking, ConfigMaps, and Secrets"
+                    "Kubernetes architecture and components, commands, namespaces, Pods, ReplicaSets, deployments, update strategies, Services, ingress, ConfigMaps, and Secrets",
+                    "Configuration management and automation with Ansible: architecture, master/slave setup, playbooks, modules, Vault, notifications, handlers, and roles"
                 ]
             },
             {
                 title: "Continuous delivery and operations",
                 topics: [
-                    "Continuous integration, build automation, code-integration triggers, and automated testing",
+                    "Continuous integration, automated code builds, integration triggers, and testing; Jenkins jobs, scheduling, pipelines, Jenkinsfiles, and web-application builds",
                     "Continuous delivery and deployment pipelines: build, test, package, and deploy stages; artifact and container-image management and deployment verification",
                     "Release and deployment strategies and environment promotion",
-                    "System and application monitoring, performance metrics, logging, and log aggregation",
+                    "System and application monitoring, performance metrics, logging, and log aggregation; Prometheus metrics and Grafana visualization",
                     "Observability, metric-log correlation, alerting, troubleshooting, and root-cause analysis",
+                    "End-to-end deployment with Docker and Kubernetes; Ansible playbooks for configuring application servers",
+                    "AI in the DevOps lifecycle: AI tools, AI-driven testing, and predictive analytics",
                     "Production Cloud and DevOps adoption, enterprise integration, common failure modes, and end-to-end delivery"
                 ]
             }
@@ -621,6 +755,17 @@ window.courseStructures = [
                     "Propositional logic, theorem proving, logic-based agents, simple facts, instances, ISA relationships, and compatible functions and predicates",
                     "Predicate-calculus knowledge representation, ontological engineering, and the knowledge-engineering process",
                     "Probability and Bayes' rule; expert-system shells and knowledge acquisition"
+                ]
+            },
+            {
+                title: "Explainable and responsible AI",
+                topics: [
+                    "Pre-model interpretability: exploratory data analysis, feature engineering, model validation and evaluation",
+                    "Model and classification visualization; traditional interpretable algorithms, scoring systems, and rule-based techniques",
+                    "Interpretable versus explainable algorithms; ensemble-based explainable models",
+                    "Post-hoc interpretability and explanations",
+                    "Explainable deep learning: neural-network visualization, transformer interpretability, intrinsic methods, perturbation methods, and gradient and backpropagation explanations",
+                    "Fairness metrics, bias mitigation, and interpretability across application areas"
                 ]
             }
         ]
@@ -668,9 +813,9 @@ window.courseStructures = [
         ]
     },
     {
-        id: "multivariable-calculus",
+        id: "calculus",
         group: "manipal",
-        name: "Multivariable Calculus, Infinite Series & Special Functions",
+        name: "Calculus",
         sections: [
             {
                 title: "Functions and differentiation",
@@ -709,6 +854,24 @@ window.courseStructures = [
                     "Definitions and properties of the Beta and Gamma functions",
                     "The Beta-Gamma relation and the duplication formula"
                 ]
+            },
+            {
+                title: "Differential equations",
+                topics: [
+                    "Higher-order linear homogeneous and nonhomogeneous differential equations",
+                    "Existence and uniqueness; linear combinations and independence of solutions; the Wronskian",
+                    "Differential operators and their properties; solving constant-coefficient equations",
+                    "Particular solutions using inverse differential operators, undetermined coefficients, and variation of parameters"
+                ]
+            },
+            {
+                title: "Laplace transforms",
+                topics: [
+                    "Laplace transforms and their properties, including derivatives, integrals, and periodic functions",
+                    "Unit-step functions and Heaviside shifting",
+                    "Inverse Laplace transforms using partial fractions and convolution",
+                    "Applications of Laplace transforms to differential and integral equations"
+                ]
             }
         ]
     },
@@ -740,31 +903,6 @@ window.courseStructures = [
                     "Newton-Cotes quadrature, the trapezoidal rule, and Simpson's one-third and three-eighths rules",
                     "Numerical solutions of initial-value problems using Taylor-series, Euler, and modified Euler methods",
                     "Second- and fourth-order Runge-Kutta methods"
-                ]
-            }
-        ]
-    },
-    {
-        id: "differential-equations-laplace-transforms",
-        group: "manipal",
-        name: "Differential Equations & Laplace Transforms",
-        sections: [
-            {
-                title: "Linear differential equations",
-                topics: [
-                    "Higher-order linear homogeneous and nonhomogeneous differential equations",
-                    "Existence and uniqueness; linear combinations and independence of solutions; the Wronskian",
-                    "Differential operators and their properties; solving constant-coefficient equations",
-                    "Particular solutions using inverse differential operators, undetermined coefficients, and variation of parameters"
-                ]
-            },
-            {
-                title: "Laplace transforms",
-                topics: [
-                    "Laplace transforms and their properties, including derivatives, integrals, and periodic functions",
-                    "Unit-step functions and Heaviside shifting",
-                    "Inverse Laplace transforms using partial fractions and convolution",
-                    "Applications of Laplace transforms to differential and integral equations"
                 ]
             }
         ]
@@ -852,14 +990,14 @@ window.courseStructures = [
                 topics: [
                     "Challenges and levels of natural-language processing; linguistic fundamentals",
                     "Text normalization, tokenization, stop-word removal, stemming, lemmatization, and morphological analysis",
-                    "Finite-state transducers and edit distance",
-                    "N-gram language models"
+                    "English morphology, finite-state morphological parsing and transducers, regular expressions, and edit distance",
+                    "N-gram language models, language-model evaluation, and smoothing techniques"
                 ]
             },
             {
                 title: "Classification, sequence labeling, and semantics",
                 topics: [
-                    "Part-of-speech tagging and named-entity recognition",
+                    "English word classes, part-of-speech tagging, and named-entity recognition",
                     "Sequence labeling and sequence models with hidden Markov models, maximum entropy Markov models, and conditional random fields",
                     "Text classification and sentiment analysis with Naive Bayes, logistic regression, and k-nearest neighbors; clustering",
                     "Distributional and vector semantics; Word2Vec, GloVe, and other word embeddings",
@@ -879,8 +1017,8 @@ window.courseStructures = [
                 topics: [
                     "Neural networks and neural language models; recurrent neural networks, LSTMs, and GRUs",
                     "Contextualized embeddings and language models, including TagLM, ELMo, and ULMFiT",
-                    "Attention mechanisms, transformers, self-attention, subword tokenization, and positional encoding",
-                    "Pretrained language models, including BERT and GPT; fine-tuning, transfer learning, and masked language models"
+                    "Attention mechanisms, transformers, self-attention, multi-head attention, subword tokenization, and positional encoding",
+                    "Pretrained language models, including BERT, GPT, and T5; fine-tuning, transfer learning, domain adaptation, and masked language models"
                 ]
             },
             {
@@ -894,9 +1032,10 @@ window.courseStructures = [
             {
                 title: "Applications, evaluation, and responsible NLP",
                 topics: [
-                    "Question answering, summarization, natural-language inference, fact-checking, machine translation, and retrieval-augmented generation",
+                    "Question answering, summarization, natural-language inference, fact-checking, machine translation, text generation, and retrieval-augmented generation",
                     "Model explainability with attention maps, attention flow and rollout, and integrated gradients",
-                    "Evaluation metrics, challenges, ethics, cultural considerations, and bias in NLP"
+                    "Evaluation metrics, challenges, ethics, cultural considerations, privacy, fairness, and bias in NLP",
+                    "PyTorch-based text preprocessing, sentiment analysis, named-entity recognition, and summarization; Hugging Face fine-tuning for NLP tasks"
                 ]
             },
             {
